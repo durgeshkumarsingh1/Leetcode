@@ -1,6 +1,7 @@
 class Solution {
 public:
     bool isIsomorphic(string s, string t) {
+    //    Approach 1 (my answer, but it uses 3 passes could have been done in 1 pass)
         unordered_map<char , char> x;
         unordered_set<char> seen;
         for(int i=0;i<s.size();i++){
