@@ -1,0 +1,18 @@
+class Solution {
+public:
+    int findMaxK(vector<int>& nums) {
+        sort(nums.begin(), nums.end());
+        int i=0;
+        int j = nums.size()-1;
+        while(i<j){
+            if(abs(nums[i]) == abs(nums[j]) && nums[i] < 0 && nums[j] >0 ){
+                return abs(nums[i]);
+            }else if(abs(nums[i]) > abs(nums[j])){
+                i++;
+            }else{
+                j--;
+            }
+        }
+        return -1;
+    }
+};
